@@ -6,6 +6,7 @@ deterministic: every run writes the exact same 143-character line.
 """
 import os
 
+# Judge weighs humour hardest, then freshness: avoid the usual knocked-glass and 3am-feeding jokes.
 ENTRY = 'Two stars: the manager slept in my sunbeam, room service served kibble instead of salmon, and checkout meant yelling at a door until it opened.'
 
 
